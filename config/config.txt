@@ -1,0 +1,5 @@
+[Storage]
+Path=C://Users//soura//OneDrive//Documents//DStorm//DStorm_py//works//speaker_recognition//Code_V1.0//featuredb
+
+[Server]
+Port=5851
